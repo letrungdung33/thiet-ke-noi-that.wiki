@@ -12,7 +12,9 @@ Giá thành thi công là yếu tố khá quan trọng trong việc đánh giá 
 # Thi công nội thất khách sạn 
 Với lợi thế có xưởng sản xuất rộng hơn 300m2, máy móc thiết bị hiện đại, nguồn vật liệu nhập khẩu, đảm bảo chất lượng, tính thẩm mỹ thành phẩm cao nhất vì vậy những sản phẩm nội thất đưa vào sử dụng trong căn hộ của bạn đều là những sản phẩm chất lượng tốt nhất. Bạnh đó, quy trình thiết kế – sản xuất- lắp đặt trọn gói tại Nội thất 9X sẽ giúp bạn tiết kiệm tối đa chi phí và thời gian. Với phương châm lấy sự hài lòng của khách hàng làm thước đo cho sự phát triển của doanh nghiệp, đến với Nội thất 9X chúng tôi chắc chắn bạn sẽ không phải thất vọng. 
 Liên hệ với chúng tôi để được tư vấn miễn phí.
+
 Công Ty TNHH Thương Mại Xây Dựng Và Đầu Tư 9X
 Địa chỉ: 1/401 Nguyễn Khang – Cầu Giấy – Hà Nội
+
 Hotline: 0904809558.
 Địa chỉ website của chúng tôi tại [đây](http://thicongnoithat9x.com/).

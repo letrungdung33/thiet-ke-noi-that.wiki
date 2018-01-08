@@ -1,4 +1,5 @@
 Nguồn:[http://thicongnoithat9x.com/uu-nhuoc-diem-khi-thi-cong-noi-go-tu-nhien/](http://thicongnoithat9x.com/uu-nhuoc-diem-khi-thi-cong-noi-go-tu-nhien/)
+
 Gỗ tự nhiên là vật liệu được rất nhiểu người ưa chuộng vì giá trị cao.Tính bền và độ chắc chắn là điều được tâm lý người sử dụng so sánh với gỗ công nghiệp.Vậy có nên lựa chọn gỗ tự nhiên cho thi công nội thất.Chúng tôi sẽ có bài phân tích để bạn hiểu hơn có nên thi công nội thất gỗ tự nhiên.
 # Gỗ tự nhiên là gì?
 Gỗ tự nhiên là vật liệu được lấy từ các khu rừng tự nhiên hay những cây trồng lấy gỗ ,nhựa ,tinh dầu hoặc lấy quả có thân cứng chắc và được đưa vào sản xuất nội thất.

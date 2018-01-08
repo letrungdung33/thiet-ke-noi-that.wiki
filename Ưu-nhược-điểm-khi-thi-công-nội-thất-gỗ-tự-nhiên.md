@@ -13,6 +13,7 @@ Chắc chắn:So với gỗ công nghiệp thì gỗ tự nhiên chắc chắn h
 # Nhược điểm của gỗ tự nhiên
 Gỗ tự nhiên cần được khai thác sau thời gian sinh trưởng tương đối lâu từ 10 năm trở lên vì vậy để khai thác được chỉ có cách khai thác trong rừng ,tương đối khan hiếm.
 Dễ cong vênh co ngót là yếu tố quan trọng ảnh hưởng đến chất lượng của đồ nội thất.Nếu người thợ không có kinh nghiệm và tay nghề cao thì rất dễ làm ra sản phẩm không đạt tiêu chuẩn.Dù ban đầu không xuất hiện nhưng theo thời gian sẽ có những lỗi như cong vênh cánh tủ,cánh cửa… dẫn đến không đóng được cánh cửa.
+
 ![](http://thicongnoithat9x.com/wp-content/uploads/2018/01/cac-phuong-phap-xu-ly-noi-that-go-bi-cong-venh-phong-rop-2.jpg)
 
 _Nếu không có tay nghề cao sản phẩm rất dễ bị lỗi_

@@ -30,6 +30,9 @@ _Vị trí kê giường hợp lý cho phòng ngủ_
 Trên đây nội thất 9x đã đưa cho bạn một số lỗi cơ bản khi thi công nội thất căn hộ.Nếu bạn không có chuyên môn về thi công nội thất hãy liên hệ với chúng tôi để  được thi công nội thất căn hộ của mình đẹp về thẩm mỹ,phong thủy và đem đến chất lượng cho cuộc sống thoải mái trong ngôi nhà của mình.
 Nội thất 9x có gần 20 năm trong lĩnh vực thi công nội thất.Với đội ngũ nhân viên giàu kinh nghiệm và luôn đổi mới sáng tạo phù hợp với xu hướng cũng như yêu cầu của khách hàng.Chúng tôi cam kết sẽ đem đến cho khách hàng những sản phẩm tốt nhất,giá thành cạnh tranh nhất.
 Nếu bạn có nhu cầu thi công nội thất căn hộ đẹp sang trọng giá thành hợp lý,hãy liên hệ với chúng tôi để được tư vấn và hỗ trợ tốt nhất.
+
 **Công Ty TNHH Thương Mại Xây Dựng Và Đầu Tư 9X**
+
 **Địa chỉ: 1/401 Nguyễn Khang – Cầu Giấy – Hà Nội**
+
 **Hotline: 0904809558.**
